@@ -29,6 +29,23 @@ namespace Biblioteka_obiektowo
                 ksiazka.czyWypozyczona = true;
             }
         }
+        public void oddajKsiazkeDoBiblioteki(Ksiazka ksiazka)
+        {
+            if (ksiazkiWypozyczone.Contains(ksiazka))
+            {
+                ksiazkiWypozyczone.Remove(ksiazka);
+                ksiazka.czyWypozyczona = false;
+            }
+         
+        }
+        public void oddajWszystkieKsiazkiDoBiblioteki()
+        {
+            foreach (Ksiazka ksiazka in ksiazkiWypozyczone)
+            {
+                ksiazka.czyWypozyczona = false;
+            }
+            ksiazkiWypozyczone.Clear();
+        }
         public void wypiszInfoOCzytelniku()
         {
             Console.WriteLine("imie :" + imie);

@@ -32,3 +32,6 @@ biblioteka.dodajKsiazkeDoBiblioteki(ksiazkaEmil);
 biblioteka.dodajKsiazkeDoBiblioteki(ksiazkaLalka);
 Console.WriteLine("testowanie metody w bibliotece");
 biblioteka.wypiszKsiazkiDostepne();
+czytelnik.oddajWszystkieKsiazkiDoBiblioteki();
+Console.WriteLine("testowanie metody w bibliotece po oddaniu ksiazek");
+biblioteka.wypiszKsiazkiDostepne();
