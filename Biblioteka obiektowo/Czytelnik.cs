@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Biblioteka_obiektowo
 {
-    internal class Czytelnik:Osoba
+  public class Czytelnik:Osoba
     {
         private static int   licznikCzytelnikow;
         private int nrEwidencyjny;
